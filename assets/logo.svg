@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="ARA 1397 logo: amber floppy disk">
+  <rect width="240" height="240" rx="42" fill="#171006"/>
+  <path d="M52 34 H158 L188 64 V206 H52 Z" fill="#3b2a10" stroke="#fbbf24" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="86" y="46" width="68" height="58" rx="7" fill="#d6c48f"/>
+  <rect x="128" y="54" width="17" height="42" rx="4" fill="#241806"/>
+  <rect x="68" y="120" width="104" height="68" rx="9" fill="#fde9b8"/>
+  <text x="120" y="152" text-anchor="middle" font-family="system-ui,sans-serif" font-size="27" font-weight="900" fill="#3a2a08">1397</text>
+  <text x="120" y="175" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#92600a">WEB MEMORY</text>
+</svg>
