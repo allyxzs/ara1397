@@ -1,0 +1,7 @@
+{
+  "snapshots": [
+    { "id": "E1", "url": "https://biblioteca.example/", "captured_at": "2001-04-12T09:30:00Z", "status": 200, "hash": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1", "size_bytes": 18432, "tags": ["library", "home"], "title": "Biblioteca — home (2001)", "mime": "text/html" },
+    { "id": "E2", "url": "https://jornal.example/edicao-43", "captured_at": "2010-01-27T08:00:00Z", "status": 404, "hash": "c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3", "size_bytes": 1204, "tags": ["news"], "title": "Not found", "mime": "text/html" },
+    { "id": "E3", "url": "https://museu.example/colecao/fotos", "captured_at": "2015-06-15T11:45:00Z", "status": 200, "hash": "d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4", "size_bytes": 2480000, "tags": ["museum", "photos"], "title": "Coleção de fotos", "mime": "text/html" }
+  ]
+}
